@@ -19,4 +19,3 @@ function factorialize(num) {
 factorialize(5);
 ```
 
-solution with map:
