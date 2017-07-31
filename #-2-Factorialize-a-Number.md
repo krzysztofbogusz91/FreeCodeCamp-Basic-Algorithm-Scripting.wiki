@@ -3,13 +3,20 @@ If the integer is represented with the letter n, a factorial is the product of a
 For example: 5! = 1 * 2 * 3 * 4 * 5 = 120
 Remember to use Read-Search-Ask if you get stuck. Write your own code.
 
+simple solution:
 ```
-
 function factorialize(num) {
-  return num;
+  
+ 
+ var sum = 1;
+  
+  for (i = 1; i <= num; i ++){
+    sum = sum * i; 
+  }
+  return sum;
 }
 
 factorialize(5);
-
-
 ```
+
+solution with map:
