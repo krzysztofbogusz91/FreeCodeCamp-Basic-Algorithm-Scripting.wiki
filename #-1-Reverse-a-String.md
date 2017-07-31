@@ -13,11 +13,10 @@ Array.prototype.join()
 Solution:
 
 
-`function reverseString(str) {`
+`function reverseString(str) {
   
-  `return str.split('').reverse().join('');`
-`}`
-
-`reverseString("hello");`
+  return str.split('').reverse().join('');
+}
+reverseString("hello");`
 
 
