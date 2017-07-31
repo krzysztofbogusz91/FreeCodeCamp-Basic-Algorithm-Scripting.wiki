@@ -1,0 +1,1 @@
+[Check here](https://github.com/krzysztofbogusz91/JavaScript-Algorithms/blob/master/1%23%20Check%20for%20palindrome/js.js)
