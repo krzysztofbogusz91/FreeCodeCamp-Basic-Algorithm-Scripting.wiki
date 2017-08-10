@@ -1,1 +1,0 @@
-1. [Reverse a String](https://github.com/krzysztofbogusz91/FreeCodeCamp-Basic-Algorithm-Scripting/wiki/%23-1-Reverse-a-String)
